@@ -8,7 +8,7 @@ hogar, de la madre y de su alimentación, **sin necesidad de un análisis de san
 | Clasificación | ¿El niño tiene anemia? (Sí / No) | Regresión Logística, Árbol de Decisión, Random Forest | **Regresión Logística** (F1 0.698, ROC-AUC 0.822) |
 | Regresión | ¿Cuál es su hemoglobina (g/dL)? | Regresión Lineal, Árbol de Decisión, Random Forest | **Random Forest** (MAE 0.50 g/dL, R² 0.738) |
 
-🌐 **App publicada:** `https://anemia-infantil-peru.streamlit.app` *(reemplazar con tu enlace después de desplegar)*
+🌐 **App publicada:** `https://anemia-infantil-peru.streamlit.app` 
 
 ---
 
